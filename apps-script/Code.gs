@@ -176,6 +176,12 @@ function getCounts() {
       counts[name] = 0;
     }
   }
+  // Drafts are listed with getDrafts(), so use that same source for the badge.
+  try {
+    counts.drafts = GmailApp.getDrafts().length;
+  } catch (error) {
+    counts.drafts = 0;
+  }
   counts.countedUpTo = 100;
   return counts;
 }
@@ -269,9 +275,9 @@ function inferFolder(thread, message) {
   var labels = messageLabels(message).join(' ').toUpperCase();
   if (safeCall(thread, 'isInTrash', false) || /\bTRASH\b/.test(labels)) return 'trash';
   if (safeCall(thread, 'isInSpam', false) || /\bSPAM\b/.test(labels)) return 'spam';
+  if (safeCall(message, 'isDraft', false) || /\bDRAFT\b/.test(labels)) return 'drafts';
   if (safeCall(thread, 'isInInbox', false) || /\bINBOX\b/.test(labels)) return 'inbox';
   if (/\bSENT\b/.test(labels)) return 'sent';
-  if (/\bDRAFT\b/.test(labels)) return 'drafts';
   return 'archive';
 }
 
@@ -518,8 +524,7 @@ function saveDraft(params, mustExist) {
   var draft;
 
   if (existing) {
-    existing.update(to, subject, text, options);
-    draft = existing;
+    draft = existing.update(to, subject, text, options) || existing;
   } else if (String(params.mode || '') === 'reply' && params.threadId) {
     // createDraftReply keeps a reply draft attached to the original thread,
     // unlike GmailApp.createDraft which starts a separate conversation.
