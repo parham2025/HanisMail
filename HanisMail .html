@@ -1181,6 +1181,7 @@
       });
     }
     function openCompose(mode, message) {
+      if ((mode === 'reply' || mode === 'forward') && !message) mode = 'new';
       composeRequestToken++;
       const account = activeAccount();
       const from = account && !account.isDemo ? account.email : (realAccounts()[0] && realAccounts()[0].email) || 'demo@hanismail.app';
@@ -1246,7 +1247,7 @@
       return realAccounts().find(account => account.email === compose.from || account.url === compose.from || account.id === compose.from) || activeAccount() || realAccounts()[0];
     }
     async function saveDraft() {
-      if (state.mutating) return;
+      if (state.mutating || state.compose.loading) return;
       const compose = state.compose;
       if (!validRecipients(compose.to, false)) { showToast(t('invalidEmail')); return; }
       const account = composeAccount();
@@ -1315,6 +1316,7 @@
     }
     async function discardDraft() {
       const compose = state.compose;
+      if (state.mutating || compose.loading) return;
       if (!compose.draftId) { closeModal(); return; }
       const account = composeAccount();
       state.mutating = true;
