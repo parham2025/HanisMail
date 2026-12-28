@@ -6,7 +6,7 @@ This folder contains the backend for HanisMail. It is separate from the single-f
 
 - Inbox, Starred, Sent, Drafts, Archive, Spam, Trash, and All Mail use explicit Gmail search scopes instead of mixing thread and folder states.
 - Drafts have their own list/get/create/update/send/discard actions.
-- Replies use the selected Gmail message and preserve HTML and plain-text bodies.
+- Replies use the selected Gmail message and preserve HTML and plain-text bodies; reply-all query booleans are parsed correctly (`"false"` is not truthy).
 - Read/unread and star operations are applied consistently to the whole thread.
 - JSONP callbacks are validated; errors have stable codes and no stack traces.
 - `doPost` is available for server-side clients, while the HTML app uses JSONP for browser compatibility with Apps Script.
@@ -38,9 +38,9 @@ All actions accept query parameters. Add `callback=yourFunctionName` for JSONP, 
 | `counts` | None |
 | `list` | `folder`, `q`, `start`, `max` |
 | `get` | `threadId`, or `draftId` |
-| `send` | `to`, `subject`, `body`, optional `cc`, `bcc`, `mode=reply`, `threadId`, `messageId` |
+| `send` | `to`, `subject`, `body` (or `plainBody`), optional `cc`, `bcc`, `mode=reply`, `threadId`, `messageId` |
 | `modify` | `threadId`, `op` (`archive`, `inbox`, `spam`, `trash`, `read`, `unread`, `star`, `unstar`, `notSpam`) |
-| `saveDraft` / `createDraft` | `to`, `subject`, `body`, optional `draftId`, `cc`, `bcc` |
+| `saveDraft` / `createDraft` | `to`, `subject`, `body` (or `plainBody`), optional `draftId`, `cc`, `bcc` |
 | `updateDraft` | `draftId` plus draft fields |
 | `sendDraft` | `draftId` |
 | `discardDraft` | `draftId` |
@@ -50,6 +50,14 @@ Example:
 ```text
 https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec?action=profile
 ```
+
+## Compatibility with an existing ClayMail relay
+
+The single-file app still accepts the original ClayMail `/exec` deployment; you do not need to replace a working connection. The compatibility layer keeps the legacy `profile`, `counts`, `list`, `get`, `send`, and `modify` calls, sends both `body` and `plainBody`, and maps **Not spam** to the legacy `inbox` operation.
+
+The original ClayMail relay has no draft-specific actions and returns only an unread-inbox count. Gmail draft create/edit/send/delete therefore needs this version 2 relay. When a legacy connection is used, draft text is preserved as a local draft on the device and the app says so instead of claiming that Gmail saved it. Legacy list rows also do not include folder metadata; the new relay provides that metadata for more accurate Starred/All Mail actions.
+
+After changing `Code.gs`, deploy a **new version** of the web app so the `/exec` URL runs the updated code.
 
 ## Security notes
 

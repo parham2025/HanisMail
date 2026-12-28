@@ -9,7 +9,7 @@
  * doPost is included for server-side clients and for testing with curl.
  */
 
-var HANISMAIL_VERSION = '2.0.0';
+var HANISMAIL_VERSION = '2.0.1';
 var HANISMAIL_MAX_PAGE = 50;
 
 function doGet(e) {
@@ -184,6 +184,11 @@ function required(value, name) {
   var text = String(value || '').trim();
   if (!text) throw new Error(name + ' is required.');
   return text;
+}
+
+function booleanValue(value) {
+  // Query parameters arrive as strings; "false" must not be truthy here.
+  return value === true || String(value || '').toLowerCase() === 'true' || String(value) === '1';
 }
 
 function getCounts() {
@@ -571,7 +576,7 @@ function saveDraft(params, mustExist) {
         }
       }
     }
-    draft = params.replyAll
+    draft = booleanValue(params.replyAll)
       ? messageToReply.createDraftReplyAll(text, options)
       : messageToReply.createDraftReply(text, options);
   } else {
