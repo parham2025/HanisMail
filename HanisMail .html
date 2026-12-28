@@ -79,6 +79,53 @@
       --side-hover: #ffd47817; --shadow: #0000007a; --highlight: #ffffff0f; --inset: #00000052;
       --focus-ring: #ffb0008c; --grid: #ffb00012; --grid-major: #ffb00021;
     }
+    body[data-theme="wine"] { background: #efeae4; }
+    body[data-theme="olive"] { background: #cfcec5; }
+    body[data-theme="brownteal"] { background: #0e0a06; }
+    .hanis-app[data-theme="wine"] {
+      --canvas: #f6f3ee; --panel: #fff; --panel-soft: #ede8e2; --panel-raised: #fff; --input: #f0ebe6;
+      --ink: #38222a; --muted: #8d7a80; --muted-strong: #5f4b53; --line: #38222a24;
+      --accent: #8a2436; --accent-strong: #4c0f1a; --accent-soft: #eedbd6; --accent-ink: #fdf1ec;
+      --accent-2: #c9a24b; --danger: #a9362c; --danger-soft: #a9362c1a;
+      --side: #3a1420; --side-deep: #260c14; --side-ink: #f7e8dd; --side-muted: #bd9aa0;
+      --side-active: #eed9c2; --side-active-ink: #4a1a24; --side-hover: #ffebdc12;
+      --shadow: #2e0f1633; --highlight: #ffffffe6; --inset: #4a1a241f; --focus-ring: #8a243680;
+      --grid: #38222a0e; --grid-major: #c19a3f29;
+      background: radial-gradient(ellipse at 4% 97%, #8a24361a, transparent 36%), radial-gradient(ellipse at 91% 2%, #c9a24b2b, transparent 33%), var(--canvas);
+    }
+    .hanis-app[data-theme="wine"] .brand-mark { color: #f7e8dd; background: linear-gradient(145deg, #a63a4e, #6e1a2a 68%, #c9a24b 165%); box-shadow: 0 8px 15px #260c1459, inset 0 2px 2px #ffffff59, inset 0 -4px 8px #28080f66; }
+    .hanis-app[data-theme="wine"] .compose-button { background: linear-gradient(#a63a4e, #8a2436 55%, #5c1420); box-shadow: 0 5px #3f0c16, 0 11px 20px #260c1452, inset 0 2px 2px #ffffff59; }
+    .hanis-app[data-theme="wine"] .unread-dot, .hanis-app[data-theme="wine"] .eyebrow-dot, .hanis-app[data-theme="wine"] .context-dot { background: #c9a24b; box-shadow: 0 0 7px #c9a24b80; }
+    .hanis-app[data-theme="wine"] ::selection { background: #ecd3cf; }
+    .hanis-app[data-theme="olive"] {
+      --canvas: #d2d2cd; --panel: #e0e0db; --panel-soft: #c7c7c1; --panel-raised: #efefeb; --input: #cdcdc7;
+      --ink: #2e3023; --muted: #6e6e63; --muted-strong: #4a4a3e; --line: #2e30232e;
+      --accent: #4f5c2b; --accent-strong: #333d1c; --accent-soft: #d3d4bd; --accent-ink: #f2f3e2;
+      --accent-2: #7a7d63; --danger: #a8573a; --danger-soft: #a8573a1f;
+      --side: #232b18; --side-deep: #181f0f; --side-ink: #edeedd; --side-muted: #8f9278;
+      --side-active: #cfd0ac; --side-active-ink: #232b18; --side-hover: #eeeede14;
+      --shadow: #181f0f47; --highlight: #fffc; --inset: #181f0f33; --focus-ring: #4f5c2b8c;
+      --grid: #3a3a3412; --grid-major: #4f5c2b21;
+      background: radial-gradient(ellipse at 4% 97%, #232b1838, transparent 38%), radial-gradient(ellipse at 90% 2%, #7a7d6359, transparent 35%), var(--canvas);
+    }
+    .hanis-app[data-theme="olive"] .brand-mark { color: #f2f3e2; background: linear-gradient(145deg, #7d8a49, #4f5c2b 65%, #2e3618 170%); box-shadow: 0 8px 15px #181f0f66, inset 0 2px 2px #fff6, inset 0 -4px 8px #141a0a73; }
+    .hanis-app[data-theme="olive"] .compose-button { background: linear-gradient(#5d6b33, #4f5c2b 58%, #333d1c); box-shadow: 0 5px #232b14, 0 11px 20px #181f0f5c, inset 0 2px 2px #fff6; }
+    .hanis-app[data-theme="olive"] ::selection { color: var(--ink); background: #cfd0ac; }
+    .hanis-app[data-theme="brownteal"] {
+      color-scheme: dark; --canvas: #151009; --panel: #1f1712; --panel-soft: #29201a; --panel-raised: #322820; --input: #241b15;
+      --ink: #f0e2d0; --muted: #b09c87; --muted-strong: #d4c2ad; --line: #f0dcbe21;
+      --accent: #33cfc8; --accent-strong: #0e6a66; --accent-soft: #113e3c; --accent-ink: #052b29;
+      --accent-2: #c98a4b; --danger: #ff8f6b; --danger-soft: #ff8f6b1a;
+      --side: #100b08; --side-deep: #0b0705; --side-ink: #f6e9d8; --side-muted: #a8927d;
+      --side-active: #33cfc8; --side-active-ink: #052b29; --side-hover: #f0dcbe12;
+      --shadow: #00000080; --highlight: #ffffff0f; --inset: #00000059; --focus-ring: #33cfc88c;
+      --grid: #33cfc812; --grid-major: #c98a4b1f;
+      background: radial-gradient(ellipse at 3% 98%, #c98a4b1f, transparent 37%), radial-gradient(ellipse at 96% 1%, #33cfc81a, transparent 36%), var(--canvas);
+    }
+    .hanis-app[data-theme="brownteal"] .brand-mark { color: #052b29; background: linear-gradient(145deg, #5ce0d8, #12a3a0 60%, #c98a4b 185%); box-shadow: 0 8px 15px #00000073, inset 0 2px 2px #ffffff80, inset 0 -4px 8px #052b2980; }
+    .hanis-app[data-theme="brownteal"] .compose-button { background: linear-gradient(#4fd8d1, #33cfc8 55%, #0e6a66); box-shadow: 0 5px #083231, 0 11px 20px #0000006b, inset 0 2px 2px #ffffff59; }
+    .hanis-app[data-theme="brownteal"] ::selection { color: var(--ink); background: #134e4c; }
+    .hanis-app[data-theme="brownteal"] .unread-dot, .hanis-app[data-theme="brownteal"] .eyebrow-dot, .hanis-app[data-theme="brownteal"] .context-dot { background: #c98a4b; box-shadow: 0 0 8px #c98a4b73; }
     .mail-layout {
       z-index: 1; position: relative; display: grid; width: 100%; height: 100%; gap: 14px;
       grid-template-columns: 248px minmax(310px, 365px) minmax(0, 1fr);
@@ -449,7 +496,8 @@
       .reader-location { display: flex; gap: 7px; overflow: hidden; font-size: 9px; }
       .mobile-back-button { width: 32px; min-width: 32px; height: 32px; padding: 0; background: var(--panel-soft); }
       .reader-actions { flex: none; gap: 0; }
-      .reader-actions .list-toggle, .reader-actions .toolbar-divider, .reader-actions .last-divider { display: none; }
+      .reader-actions .toolbar-divider, .reader-actions .last-divider { display: none; }
+      .reader-actions .list-toggle { display: inline-flex; }
       .reader-action, .reply-toolbar-button { width: 30px; min-width: 30px; height: 32px; padding: 0; border-radius: 9px; }
       .reply-toolbar-button { width: 32px; margin-inline-start: 2px; }
       .reply-toolbar-button span { display: none; }
@@ -558,7 +606,10 @@
       { id: 'cream', label: 'themeCream', color: '#ed7358' },
       { id: 'coral', label: 'themeCoral', color: '#e95d40' },
       { id: 'midnight', label: 'themeMidnight', color: '#19283f' },
-      { id: 'forge', label: 'themeForge', color: '#ffb000' }
+      { id: 'forge', label: 'themeForge', color: '#ffb000' },
+      { id: 'wine', label: 'themeWine', color: '#8a2436' },
+      { id: 'olive', label: 'themeOlive', color: '#4f5c2b' },
+      { id: 'brownteal', label: 'themeBrownTeal', color: '#33cfc8' }
     ];
     const avatarColors = ['#dc8c6d', '#748fb7', '#bd8b55', '#6a9c87', '#8f80b5', '#c7727d'];
 
@@ -587,7 +638,7 @@
         refreshAll: 'تازه کردن همه', setupGuide: 'راهنمای راه‌اندازی', setupGuideText: 'هنوز رله نساختی؟ از اینجا شروع کن؛ فقط چند دقیقه طول می‌کشه.',
         openGuide: 'راهنمای کامل', getCode: 'دریافت کد پشت پرده', close: 'بستن', settings: 'تنظیمات',
         language: 'زبان', theme: 'رنگ و حال‌وهوا', themeCream: 'کرم + سرمه‌ای', themeCoral: 'مرجانی',
-        themeMidnight: 'نیمه‌شب', themeForge: 'کوره', localMode: 'ذخیره روی همین دستگاه',
+        themeMidnight: 'نیمه‌شب', themeForge: 'کوره', themeWine: 'شرابی', themeOlive: 'توسی + زیتونی', themeBrownTeal: 'قهوه‌ای + فیروزه‌ای', localMode: 'ذخیره روی همین دستگاه',
         connectedAs: 'متصل به', connectionError: 'ارتباط برقرار نشد', retry: 'تلاش دوباره', loading: 'در حال بارگذاری…',
         sentToast: 'پیام ارسال شد.', draftSaved: 'پیش‌نویس ذخیره شد.', draftDiscarded: 'پیش‌نویس حذف شد.',
         movedToArchive: 'نامه به بایگانی رفت.', movedToSpam: 'نامه به هرزنامه رفت.', movedToTrash: 'نامه به زباله‌دان رفت.',
@@ -601,7 +652,8 @@
         networkError: 'به رله دسترسی ندارم؛ آدرس و دسترسی deployment رو چک کن.',
         draftLoading: 'در حال باز کردن پیش‌نویس…', noSubject: 'بدون موضوع', unknownSender: 'فرستنده ناشناس',
         messages: 'پیام‌ها', replyAll: 'پاسخ به همه', saveAndClose: 'ذخیره و بستن', permanentNote: 'حذف همیشگی در جیمیل با این رله پشتیبانی نمی‌شه.',
-        localDraftNote: 'پیش‌نویس موقت روی این دستگاه هم نگه داشته می‌شه.', accountAll: 'همه حساب‌ها',
+        localDraftNote: 'پیش‌نویس موقت روی این دستگاه هم نگه داشته می‌شه.', legacyDraftUnsupported: 'رله‌ی قدیمی پیش‌نویس جیمیل رو پشتیبانی نمی‌کنه؛ برای پیش‌نویس از رله‌ی جدید استفاده کن.',
+        legacyDraftLocal: 'پیش‌نویس روی همین دستگاه ذخیره شد؛ رله‌ی قدیمی پیش‌نویس جیمیل رو نمی‌سازه.', legacyDraftNotice: 'این پیش‌نویس با رله‌ی قدیمی فقط برای ویرایش محلی باز می‌شه.', accountAll: 'همه حساب‌ها',
         accountAllHint: '{count} حساب متصل', addAnother: 'افزودن حساب دیگه', demoModeHint: 'برای دیدن ظاهر هانی‌میل، چند نامه نمونه آماده کردیم.'
       },
       en: {
@@ -623,7 +675,7 @@
         remove: 'Remove', switch: 'Switch', refreshAll: 'Refresh all', setupGuide: 'Setup guide',
         setupGuideText: 'New to the relay? Start here — it only takes a few minutes.', openGuide: 'Open full guide', getCode: 'Get backend code',
         close: 'Close', settings: 'Settings', language: 'Language', theme: 'Color mood', themeCream: 'Cream + navy',
-        themeCoral: 'Coral clay', themeMidnight: 'Midnight', themeForge: 'Forge amber', localMode: 'Saved on this device',
+        themeCoral: 'Coral clay', themeMidnight: 'Midnight', themeForge: 'Forge amber', themeWine: 'Wine', themeOlive: 'Olive gray', themeBrownTeal: 'Brown teal', localMode: 'Saved on this device',
         connectedAs: 'Connected as', connectionError: 'Could not connect', retry: 'Try again', loading: 'Loading…',
         sentToast: 'Email sent.', draftSaved: 'Draft saved.', draftDiscarded: 'Draft discarded.', movedToArchive: 'Moved to archive.',
         movedToSpam: 'Moved to spam.', movedToTrash: 'Moved to trash.', restored: 'Moved back to inbox.', starredToast: 'Starred.',
@@ -635,7 +687,8 @@
         allRefreshed: 'All accounts refreshed.', timeout: 'The relay took too long; try again.', networkError: 'Could not reach the relay; check the URL and deployment access.',
         draftLoading: 'Opening draft…', noSubject: 'No subject', unknownSender: 'Unknown sender', messages: 'Messages',
         replyAll: 'Reply all', saveAndClose: 'Save & close', permanentNote: 'Permanent deletion is not supported by this relay.',
-        localDraftNote: 'A temporary draft is also kept on this device.', accountAll: 'All accounts',
+        localDraftNote: 'A temporary draft is also kept on this device.', legacyDraftUnsupported: 'This legacy relay does not support Gmail drafts; use the new relay for drafts.',
+        legacyDraftLocal: 'Draft saved on this device; the legacy relay cannot save a Gmail draft.', legacyDraftNotice: 'This legacy draft can only be edited locally.', accountAll: 'All accounts',
         accountAllHint: '{count} connected accounts', addAnother: 'Add another account', demoModeHint: 'We added a few sample emails to show off HanisMail.'
       },
       ku: {
@@ -657,7 +710,7 @@
         testing: 'لە تاقیکردنەوەدایە…', remove: 'لابردن', switch: 'گۆڕین', refreshAll: 'نوێکردنەوەی هەموو', setupGuide: 'ڕێنماییsetup',
         setupGuideText: 'بۆ دەستپێکردن لێره‌وه‌ دەست پێ بکە.', openGuide: 'ڕێنمایی تەواو', getCode: 'وەرگرتنی کۆد', close: 'داخستن',
         settings: ' تنظیمات', language: 'زمان', theme: 'ڕەنگ', themeCream: 'کریم + شین', themeCoral: 'سوور',
-        themeMidnight: 'شەو', themeForge: 'كۆرە', localMode: 'لە سەر ئەم ئامێرە پاشەکەوتکراوە', connectedAs: 'بەستراوە بە',
+        themeMidnight: 'شەو', themeForge: 'كۆرە', themeWine: 'شرابی', themeOlive: 'زەیتون + خاکستری', themeBrownTeal: 'قه‌وە + فیروزه', localMode: 'لە سەر ئەم ئامێرە پاشەکەوتکراوە', connectedAs: 'بەستراوە بە',
         connectionError: '/connect نەکرا', retry: 'تاقی کردنەوە', loading: 'بارکردن…', sentToast: 'نامە نێردرا.', draftSaved: 'ڕەشنووس پاشەکەوتکرا.',
         draftDiscarded: 'ڕەشنووس سڕایەوە.', movedToArchive: 'نامە چوو بۆ ئەرشیف.', movedToSpam: 'نامە چوو بۆ سپام.',
         movedToTrash: 'نامە چوو بۆ سڕاوەکان.', restored: 'نامە گەڕایەوە.', starredToast: 'دڵخوازکرا.', unstarredToast: 'دڵخواز لابراو.',
@@ -668,6 +721,7 @@
         timeout: 'وەڵامی relay درەنگ بوو؛ دووبارە تاقی بکەرەوە.', networkError: 'لە relay دەست نەگەیشت.', draftLoading: 'ڕەشنووس دەکرێتەوە…',
         noSubject: 'بی سەرچاو', unknownSender: 'ناسراو نییە', messages: 'نامەکان', replyAll: 'وەڵامی هەموو', saveAndClose: 'پاشەکەوت و داخستن',
         permanentNote: 'سڕینەوەی هەتایی لەم relay دا پشتگیری دەکرێت.', localDraftNote: 'ڕەشنووسی کاتی لەسەر ئەم ئامێرە پاشەکەوت دەکرێت.',
+        legacyDraftUnsupported: 'ئەم relayە کۆنەی ڕەشنووسی Gmail پشتگیری ناکات؛ بۆ ڕەشنووس relayی نوێ بەکار بهێنە.', legacyDraftLocal: 'ڕەشنووس لەسەر ئەم ئامێرە پاشەکەوتکرا؛ relayی کۆن ڕەشنووسی Gmail نادرێت.', legacyDraftNotice: 'ئەم ڕەشنووسە بە relayی کۆن تەنها بە شێوازی محلی دەکرێتەوە.',
         accountAll: 'هەموو هەژمارەکان', accountAllHint: '{count} هەژماری بەستراو', addAnother: 'زیادکردنی هەژمارێکی تر', demoModeHint: 'چەند نامەی نموونە بۆ نمایش.'
       }
     };
@@ -728,7 +782,11 @@
       return '<svg class="icon" width="' + pixels + '" height="' + pixels + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-' + name + '"></use></svg>';
     }
     function textToHtml(value) {
-      return esc(value).replace(/\r?\n/g, '<br>');
+      // Quotes are safe in text nodes; leaving them readable also keeps the
+      // legacy relay's plain-text conversion from showing HTML entities.
+      return String(value === null || typeof value === 'undefined' ? '' : value)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/\r?\n/g, '<br>');
     }
     function htmlToText(value) {
       try {
@@ -765,6 +823,19 @@
     }
     function initial(value) { return Array.from(String(value || '?').trim())[0] || '?'; }
     function realAccounts() { return state.accounts.filter(account => account && account.url); }
+    function isUnsupportedAction(error) {
+      return /unknown action|action.*(?:not supported|unsupported)/i.test(String(error && error.message || ''));
+    }
+    function applyRelayProfile(account, profile) {
+      if (!account || !profile) return;
+      account.email = profile.email || account.email || '';
+      account.relayVersion = profile.version || '';
+      // Do not infer legacy from a missing optional version: older test and
+      // compatible relays may omit it too. Explicit capabilities and the
+      // response shape below are safer; unknown draft actions have a fallback.
+      if (profile.version || profile.supportsDrafts === true) account.legacy = false;
+      if (profile.legacy === true || profile.supportsDrafts === false) account.legacy = true;
+    }
     function demoAccount() { return { id: 'demo', url: '', email: 'demo@hanismail.app', status: 'demo', threads: demoThreads, counts: {}, isDemo: true }; }
     function accountById(id) {
       if (id === 'demo' && !realAccounts().length) return demoAccount();
@@ -783,12 +854,18 @@
     }
     function msgKey(message) { return message.accountId + '::' + message.id; }
     function normalizeThread(raw, account, requestedFolder) {
-      const actualFolder = raw.actualFolder || raw.folder || requestedFolder || 'inbox';
+      raw = raw || {};
+      // ClayMail returns only thread fields. In Starred/All Mail it cannot
+      // tell us the real folder, so leave it unknown instead of inventing one.
+      const legacyRow = !raw.actualFolder && !raw.folder && !raw.draftId && !raw.kind;
+      const legacyDraft = requestedFolder === 'drafts' && legacyRow;
       const draftId = raw.draftId || '';
+      const folderFallback = legacyDraft ? 'drafts' : (requestedFolder === 'starred' || requestedFolder === 'all' ? '' : (requestedFolder || 'inbox'));
+      const actualFolder = raw.actualFolder || raw.folder || folderFallback;
       const id = draftId ? 'draft-' + draftId : (raw.threadId || raw.id || ('thread-' + Date.now() + '-' + Math.random()));
       return {
-        id, threadId: raw.threadId || '', draftId, kind: raw.kind || (draftId ? 'draft' : 'thread'),
-        accountId: account.id, accountEmail: account.email || '', folder: requestedFolder === 'starred' || requestedFolder === 'all' ? actualFolder : (raw.folder || requestedFolder),
+        id, threadId: raw.threadId || raw.id || '', draftId, kind: raw.kind || (legacyDraft || draftId ? 'draft' : 'thread'), legacyDraft,
+        accountId: account.id, accountEmail: account.email || '', folder: legacyDraft ? 'drafts' : (requestedFolder === 'starred' || requestedFolder === 'all' ? actualFolder : (raw.folder || requestedFolder)),
         actualFolder, fromName: raw.fromName || raw.fromEmail || t('unknownSender'), fromEmail: raw.fromEmail || '',
         to: raw.to || '', subject: raw.subject || t('noSubject'), preview: raw.snippet || raw.preview || '',
         body: raw.body || '', plainBody: raw.plainBody || '', messages: Array.isArray(raw.messages) ? raw.messages : [],
@@ -863,7 +940,7 @@
       return { title: account && account.email ? account.email : t('account'), subtitle: account && account.error ? t('connectionError') : t(account && account.status === 'connected' ? 'connected' : 'notConnected'), status: account && account.error ? 'error' : account && account.status === 'connected' ? 'connected' : '' };
     }
     function saveAccounts() {
-      storageSet(ACCOUNTS_KEY, JSON.stringify(realAccounts().map(account => ({ id: account.id, url: account.url, email: account.email || '' }))));
+      storageSet(ACCOUNTS_KEY, JSON.stringify(realAccounts().map(account => ({ id: account.id, url: account.url, email: account.email || '', relayVersion: account.relayVersion || '', legacy: account.legacy === true }))));
       storageSet(ACTIVE_KEY, state.activeAccountId);
       storageRemove(LEGACY_RELAY_KEY);
     }
@@ -878,11 +955,12 @@
       if (!Array.isArray(saved)) saved = [];
       state.accounts = saved.filter(account => account && validRelay(account.url)).map(account => ({
         id: String(account.id || account.url), url: account.url, email: account.email || '', status: account.email ? 'connected' : 'idle',
+        relayVersion: account.relayVersion || '', legacy: account.legacy === true,
         threads: [], counts: {}, loaded: false, loading: false, error: ''
       }));
       const legacy = storageGet(LEGACY_RELAY_KEY);
       if (!state.accounts.length && legacy && validRelay(legacy)) {
-        state.accounts = [{ id: legacy, url: legacy, email: '', status: 'idle', threads: [], counts: {}, loaded: false, loading: false, error: '' }];
+        state.accounts = [{ id: legacy, url: legacy, email: '', status: 'idle', relayVersion: '', legacy: true, threads: [], counts: {}, loaded: false, loading: false, error: '' }];
       }
       const active = storageGet(ACTIVE_KEY);
       state.activeAccountId = active || (state.accounts.length > 1 ? 'all' : state.accounts[0] && state.accounts[0].id) || 'demo';
@@ -1020,7 +1098,7 @@
       const key = msgKey(message);
       const selected = state.selectedId === key;
       const showAccount = state.activeAccountId === 'all' && realAccounts().length;
-      return '<div class="thread-row' + (message.unread ? ' is-unread' : '') + (selected ? ' is-selected' : '') + '" role="option" tabindex="0" aria-selected="' + selected + '" data-action="select-thread" data-key="' + esc(key) + '" style="--reveal-order:' + index + '"><div class="thread-avatar" style="background:' + message.tone + '">' + esc(initial(message.fromName)) + '</div><div class="thread-main"><div class="thread-meta-row"><span class="thread-sender">' + (message.unread ? '<i class="unread-dot" aria-label="' + esc(t('unread')) + '"></i>' : '') + esc(message.fromName) + '</span><time datetime="' + esc(new Date(message.timestamp).toISOString()) + '">' + esc(formatDate(message.timestamp)) + '</time></div><div class="thread-subject">' + esc(message.subject) + '</div><div class="thread-preview">' + esc(message.preview) + '</div><div class="thread-foot"><span class="thread-sender-address" dir="ltr">' + esc(message.fromEmail) + '</span>' + (showAccount ? '<span class="account-mini" dir="ltr">' + esc(message.accountEmail) + '</span>' : '') + '<button class="thread-star' + (message.starred ? ' is-starred' : '') + '" data-action="star" data-key="' + esc(key) + '" aria-label="' + esc(t(message.starred ? 'removeStar' : 'addStar')) + '" title="' + esc(t(message.starred ? 'removeStar' : 'addStar')) + '">' + icon('star', 16) + '</button></div></div></div>';
+      return '<div class="thread-row' + (message.unread ? ' is-unread' : '') + (selected ? ' is-selected' : '') + '" role="option" tabindex="0" aria-selected="' + selected + '" data-action="select-thread" data-key="' + esc(key) + '" style="--reveal-order:' + index + '"><div class="thread-avatar" style="background:' + message.tone + '">' + esc(initial(message.fromName)) + '</div><div class="thread-main"><div class="thread-meta-row"><span class="thread-sender">' + (message.unread ? '<i class="unread-dot" aria-label="' + esc(t('unread')) + '"></i>' : '') + esc(message.fromName) + '</span><time datetime="' + esc(new Date(message.timestamp).toISOString()) + '">' + esc(formatDate(message.timestamp)) + '</time></div><div class="thread-subject">' + esc(message.subject) + '</div><div class="thread-preview">' + esc(message.preview) + '</div><div class="thread-foot"><span class="thread-sender-address" dir="ltr">' + esc(message.fromEmail) + '</span>' + (showAccount ? '<span class="account-mini" dir="ltr">' + esc(message.accountEmail) + '</span>' : '') + (message.kind === 'draft' ? '' : '<button class="thread-star' + (message.starred ? ' is-starred' : '') + '" data-action="star" data-key="' + esc(key) + '" aria-label="' + esc(t(message.starred ? 'removeStar' : 'addStar')) + '" title="' + esc(t(message.starred ? 'removeStar' : 'addStar')) + '">' + icon('star', 16) + '</button>') + '</div></div></div>';
     }
     function renderReader() {
       const message = selectedMessage();
@@ -1035,15 +1113,33 @@
         content = '<div class="reader-empty-state"><div class="waiting-orbit"></div><h2>' + esc(t('draftLoading')) + '</h2><p>' + esc(message.subject) + '</p></div>';
       } else content = renderConversation(message, reader);
       const folderName = t(state.folder === 'all' ? 'allMail' : state.folder);
-      return '<section class="reader-pane' + (state.mobileReader ? ' mobile-open' : '') + '" aria-label="' + esc(folderName) + '"><div class="reader-progress" aria-hidden="true"><span id="reader-progress-bar"></span></div>' + (message ? renderReaderToolbar(message) : '<div class="reader-toolbar"><div class="reader-location"><span class="location-mark"></span><span>' + esc(folderName) + '</span></div></div>') + content + '</section>';
+      return '<section class="reader-pane' + (state.mobileReader ? ' mobile-open' : '') + '" aria-label="' + esc(folderName) + '"><div class="reader-progress" aria-hidden="true"><span id="reader-progress-bar"></span></div>' + renderReaderToolbar(message) + content + '</section>';
+    }
+    function renderListToggle() {
+      const label = t(state.listCollapsed ? 'showList' : 'hideList');
+      return '<button class="reader-action list-toggle" data-action="toggle-list" title="' + esc(label) + '" aria-label="' + esc(label) + '" aria-pressed="' + state.listCollapsed + '">' +
+        icon(state.listCollapsed ? 'chevron' : 'back', 17) + '<span class="action-label">' + esc(label) + '</span></button>';
     }
     function renderReaderToolbar(message) {
-      const actual = message.actualFolder || message.folder;
+      const folderName = t(state.folder === 'all' ? 'allMail' : state.folder);
+      const location = '<div class="reader-location">' +
+        (message ? '<button class="icon-button mobile-back-button" data-action="mobile-back" aria-label="' + esc(t('back')) + '">' + icon('back', 19) + '</button>' : '') +
+        '<span class="location-mark"></span><span>' + esc(folderName) + '</span></div>';
+      // This button is deliberately rendered even when there is no selected
+      // message. Otherwise a collapsed/empty reader has no way to reopen the list.
+      if (!message) return '<header class="reader-toolbar">' + location + '<div class="reader-actions">' + renderListToggle() + '</div></header>';
+      const actual = message.actualFolder || message.folder || '';
       const archiveLabel = actual === 'trash' || actual === 'archive' ? t('restore') : t('archiveAction');
       const spamLabel = actual === 'spam' ? t('notSpam') : t('spamAction');
       const trashLabel = actual === 'trash' ? t('restore') : t('trashAction');
       const key = msgKey(message);
-      return '<header class="reader-toolbar"><div class="reader-location"><button class="icon-button mobile-back-button" data-action="mobile-back" aria-label="' + esc(t('back')) + '">' + icon('back', 19) + '</button><span class="location-mark"></span><span>' + esc(t(state.folder === 'all' ? 'allMail' : state.folder)) + '</span></div><div class="reader-actions"><button class="reader-action list-toggle" data-action="toggle-list" title="' + esc(t(state.listCollapsed ? 'showList' : 'hideList')) + '" aria-label="' + esc(t(state.listCollapsed ? 'showList' : 'hideList')) + '">' + icon(state.listCollapsed ? 'chevron' : 'back', 17) + '<span class="action-label">' + esc(t(state.listCollapsed ? 'showList' : 'hideList')) + '</span></button><span class="toolbar-divider"></span><button class="reader-action" data-action="modify" data-op="' + (actual === 'trash' || actual === 'archive' ? 'inbox' : 'archive') + '" title="' + esc(archiveLabel) + '" aria-label="' + esc(archiveLabel) + '">' + icon('archive', 17) + '<span class="action-label">' + esc(archiveLabel) + '</span></button><button class="reader-action" data-action="modify" data-op="' + (actual === 'spam' ? 'notSpam' : 'spam') + '" title="' + esc(spamLabel) + '" aria-label="' + esc(spamLabel) + '">' + icon('spam', 17) + '<span class="action-label">' + esc(spamLabel) + '</span></button><button class="reader-action danger-action" data-action="modify" data-op="' + (actual === 'trash' ? 'inbox' : 'trash') + '" title="' + esc(trashLabel) + '" aria-label="' + esc(trashLabel) + '">' + icon('trash', 17) + '<span class="action-label">' + esc(trashLabel) + '</span></button><span class="toolbar-divider last-divider"></span><button class="reader-action" data-action="modify" data-op="' + (message.unread ? 'read' : 'unread') + '" title="' + esc(t(message.unread ? 'markRead' : 'markUnread')) + '" aria-label="' + esc(t(message.unread ? 'markRead' : 'markUnread')) + '">' + icon(message.unread ? 'read' : 'unread', 17) + '<span class="action-label">' + esc(t(message.unread ? 'markRead' : 'markUnread')) + '</span></button><button class="reader-action star-reader-action' + (message.starred ? ' is-starred' : '') + '" data-action="star" data-key="' + esc(key) + '" title="' + esc(t(message.starred ? 'removeStar' : 'addStar')) + '" aria-label="' + esc(t(message.starred ? 'removeStar' : 'addStar')) + '">' + icon('star', 17) + '</button><button class="reply-toolbar-button" data-action="reply">' + icon('reply', 17) + '<span>' + esc(t('reply')) + '</span></button></div></header>';
+      return '<header class="reader-toolbar">' + location + '<div class="reader-actions">' + renderListToggle() +
+        '<span class="toolbar-divider"></span><button class="reader-action" data-action="modify" data-op="' + (actual === 'trash' || actual === 'archive' ? 'inbox' : 'archive') + '" title="' + esc(archiveLabel) + '" aria-label="' + esc(archiveLabel) + '">' + icon('archive', 17) + '<span class="action-label">' + esc(archiveLabel) + '</span></button>' +
+        '<button class="reader-action" data-action="modify" data-op="' + (actual === 'spam' ? 'notSpam' : 'spam') + '" title="' + esc(spamLabel) + '" aria-label="' + esc(spamLabel) + '">' + icon('spam', 17) + '<span class="action-label">' + esc(spamLabel) + '</span></button>' +
+        '<button class="reader-action danger-action" data-action="modify" data-op="' + (actual === 'trash' ? 'inbox' : 'trash') + '" title="' + esc(trashLabel) + '" aria-label="' + esc(trashLabel) + '">' + icon('trash', 17) + '<span class="action-label">' + esc(trashLabel) + '</span></button>' +
+        '<span class="toolbar-divider last-divider"></span><button class="reader-action" data-action="modify" data-op="' + (message.unread ? 'read' : 'unread') + '" title="' + esc(t(message.unread ? 'markRead' : 'markUnread')) + '" aria-label="' + esc(t(message.unread ? 'markRead' : 'markUnread')) + '">' + icon(message.unread ? 'read' : 'unread', 17) + '<span class="action-label">' + esc(t(message.unread ? 'markRead' : 'markUnread')) + '</span></button>' +
+        '<button class="reader-action star-reader-action' + (message.starred ? ' is-starred' : '') + '" data-action="star" data-key="' + esc(key) + '" title="' + esc(t(message.starred ? 'removeStar' : 'addStar')) + '" aria-label="' + esc(t(message.starred ? 'removeStar' : 'addStar')) + '">' + icon('star', 17) + '</button>' +
+        '<button class="reply-toolbar-button" data-action="reply">' + icon('reply', 17) + '<span>' + esc(t('reply')) + '</span></button></div></header>';
     }
     function renderConversation(message, reader) {
       const key = msgKey(message);
@@ -1071,9 +1167,9 @@
       const compose = state.compose;
       const accounts = realAccounts();
       const options = accounts.length ? accounts.map(account => '<option value="' + esc(account.email || account.url) + '"' + (compose.from === account.email || compose.from === account.url || compose.from === account.id ? ' selected' : '') + '>' + esc(account.email || account.url) + '</option>').join('') : '<option value="demo@hanismail.app">demo@hanismail.app</option>';
-      const title = compose.mode === 'reply' ? t('replyMessage') : compose.mode === 'forward' ? t('forwardMessage') : compose.draftId ? t('editDraft') : t('newMessage');
+      const title = compose.mode === 'reply' ? t('replyMessage') : compose.mode === 'forward' ? t('forwardMessage') : (compose.mode === 'draft' || compose.draftId) ? t('editDraft') : t('newMessage');
       const note = !accounts.length ? t('demoNotice') : t('localDraftNote');
-      return '<div class="modal-backdrop" data-action="close-modal"><section class="modal compose-modal" role="dialog" aria-modal="true" aria-labelledby="compose-heading" data-modal><header class="compose-modal-header"><div class="compose-modal-title"><div class="compose-modal-icon">' + icon(compose.draftId ? 'edit' : 'plus', 18) + '</div><div><span class="modal-eyebrow">HANISMAIL</span><h2 id="compose-heading">' + esc(title) + '</h2></div></div><button class="modal-close" data-action="close-modal" aria-label="' + esc(t('close')) + '">' + icon('close', 18) + '</button></header><p class="compose-hint">' + esc(note) + '</p>' + (hasLocalDraft() && !compose.body && !compose.to && !compose.subject ? '<button class="small-button" type="button" data-action="restore-local-draft">' + icon('file', 14) + esc(t('restore') + ' ' + t('drafts')) + '</button>' : '') + '<form id="compose-form" class="compose-form"><label class="compose-field"><span>' + esc(t('from')) + '</span><select id="compose-from" data-input="compose-from">' + options + '</select></label><label class="compose-field"><span>' + esc(t('to')) + '</span><input id="compose-to" data-input="compose-to" type="text" dir="ltr" value="' + esc(compose.to) + '" placeholder="name@example.com" autocomplete="off"' + (compose.mode === 'reply' ? ' readonly' : '') + '></label><label class="compose-field"><span>' + esc(t('subject')) + '</span><input id="compose-subject" data-input="compose-subject" type="text" dir="auto" value="' + esc(compose.subject) + '" placeholder="' + esc(t('subject')) + '"></label><label class="compose-field compose-message-field"><span>' + esc(t('message')) + '</span><textarea id="compose-body" data-input="compose-body" dir="auto" placeholder="' + esc(t('message')) + '">' + esc(compose.body) + '</textarea></label><details class="extra-fields"><summary>' + esc(t('cc') + ' / ' + t('bcc')) + '</summary><label class="compose-field"><span>' + esc(t('cc')) + '</span><input id="compose-cc" data-input="compose-cc" type="text" dir="ltr" value="' + esc(compose.cc) + '"></label><label class="compose-field"><span>' + esc(t('bcc')) + '</span><input id="compose-bcc" data-input="compose-bcc" type="text" dir="ltr" value="' + esc(compose.bcc) + '"></label></details><footer class="compose-modal-footer"><span class="local-draft-note"><span></span>' + esc(!accounts.length ? t('demo') : t('localMode')) + '</span><div class="compose-footer-actions">' + '<button class="secondary-button" type="button" data-action="save-draft">' + icon('file', 15) + esc(t('saveDraft')) + '</button>' + (compose.draftId ? '<button class="danger-button" type="button" data-action="discard-draft">' + icon('trash', 15) + esc(t('discardDraft')) + '</button>' : '') + '<button class="secondary-button" type="button" data-action="close-modal">' + esc(t('cancel')) + '</button><button class="primary-button" type="submit"' + (state.mutating || compose.loading ? ' disabled' : '') + '>' + icon('send', 16) + esc(state.mutating ? t('loading') : t('send')) + '</button></div></footer></form></section></div>';
+      return '<div class="modal-backdrop" data-action="close-modal"><section class="modal compose-modal" role="dialog" aria-modal="true" aria-labelledby="compose-heading" data-modal><header class="compose-modal-header"><div class="compose-modal-title"><div class="compose-modal-icon">' + icon(compose.mode === 'draft' || compose.draftId ? 'edit' : 'plus', 18) + '</div><div><span class="modal-eyebrow">HANISMAIL</span><h2 id="compose-heading">' + esc(title) + '</h2></div></div><button class="modal-close" data-action="close-modal" aria-label="' + esc(t('close')) + '">' + icon('close', 18) + '</button></header><p class="compose-hint">' + esc(note) + '</p>' + (hasLocalDraft() && !compose.body && !compose.to && !compose.subject ? '<button class="small-button" type="button" data-action="restore-local-draft">' + icon('file', 14) + esc(t('restore') + ' ' + t('drafts')) + '</button>' : '') + '<form id="compose-form" class="compose-form"><label class="compose-field"><span>' + esc(t('from')) + '</span><select id="compose-from" data-input="compose-from">' + options + '</select></label><label class="compose-field"><span>' + esc(t('to')) + '</span><input id="compose-to" data-input="compose-to" type="text" dir="ltr" value="' + esc(compose.to) + '" placeholder="name@example.com" autocomplete="off"' + (compose.mode === 'reply' ? ' readonly' : '') + '></label><label class="compose-field"><span>' + esc(t('subject')) + '</span><input id="compose-subject" data-input="compose-subject" type="text" dir="auto" value="' + esc(compose.subject) + '" placeholder="' + esc(t('subject')) + '"></label><label class="compose-field compose-message-field"><span>' + esc(t('message')) + '</span><textarea id="compose-body" data-input="compose-body" dir="auto" placeholder="' + esc(t('message')) + '">' + esc(compose.body) + '</textarea></label><details class="extra-fields"><summary>' + esc(t('cc') + ' / ' + t('bcc')) + '</summary><label class="compose-field"><span>' + esc(t('cc')) + '</span><input id="compose-cc" data-input="compose-cc" type="text" dir="ltr" value="' + esc(compose.cc) + '"></label><label class="compose-field"><span>' + esc(t('bcc')) + '</span><input id="compose-bcc" data-input="compose-bcc" type="text" dir="ltr" value="' + esc(compose.bcc) + '"></label></details><footer class="compose-modal-footer"><span class="local-draft-note"><span></span>' + esc(!accounts.length ? t('demo') : t('localMode')) + '</span><div class="compose-footer-actions">' + '<button class="secondary-button" type="button" data-action="save-draft">' + icon('file', 15) + esc(t('saveDraft')) + '</button>' + (compose.draftId ? '<button class="danger-button" type="button" data-action="discard-draft">' + icon('trash', 15) + esc(t('discardDraft')) + '</button>' : '') + '<button class="secondary-button" type="button" data-action="close-modal">' + esc(t('cancel')) + '</button><button class="primary-button" type="submit"' + (state.mutating || compose.loading ? ' disabled' : '') + '>' + icon('send', 16) + esc(state.mutating ? t('loading') : t('send')) + '</button></div></footer></form></section></div>';
     }
     function renderAccountsModal() {
       const accounts = realAccounts();
@@ -1156,27 +1252,48 @@
     }
     function openDraft(message) {
       const request = ++composeRequestToken;
+      const account = accountById(message.accountId);
+      const localLegacyDraft = message.legacyDraft || !message.draftId || (account && account.legacy);
       state.selectedId = msgKey(message);
       state.mobileReader = false;
-      state.compose = { ...blankCompose(), mode: 'draft', draftId: message.draftId, from: message.accountEmail || message.fromEmail, to: message.to || '', subject: message.subject === t('noSubject') ? '' : message.subject, body: message.plainBody || htmlToText(message.body) || message.preview || '', loading: true };
+      state.compose = {
+        ...blankCompose(), mode: 'draft', draftId: message.draftId || '',
+        from: (account && (account.email || account.url)) || message.accountEmail || message.fromEmail,
+        to: message.to || '', subject: message.subject === t('noSubject') ? '' : message.subject,
+        body: message.plainBody || htmlToText(message.body) || message.preview || '',
+        loading: false, legacyDraft: localLegacyDraft
+      };
       state.modal = 'compose';
-      render();
-      if (message.accountId === 'demo') {
-        state.compose.loading = false;
+      if (message.accountId === 'demo') { render(); return; }
+      if (!account) { showToast(t('relayFirst')); render(); return; }
+      if (localLegacyDraft) {
+        showToast(t('legacyDraftNotice'));
         render();
         return;
       }
-      const account = accountById(message.accountId);
-      if (!account) return;
+      state.compose.loading = true;
+      render();
       api(account.url, 'get', { draftId: message.draftId }).then(data => {
         if (request !== composeRequestToken || state.modal !== 'compose') return;
-        state.compose = { ...blankCompose(), mode: 'draft', draftId: data.draftId || message.draftId, from: account.email, to: data.to || '', subject: data.subject || '', body: data.plainBody || htmlToText(data.body) || '', cc: data.cc || '', bcc: data.bcc || '', loading: false };
+        state.compose = {
+          ...blankCompose(), mode: 'draft', draftId: data.draftId || message.draftId,
+          from: account.email || account.url || message.accountEmail, to: data.to || '', subject: data.subject || '',
+          body: data.plainBody || htmlToText(data.body) || '', cc: data.cc || '', bcc: data.bcc || '',
+          loading: false, legacyDraft: false
+        };
         render();
       }).catch(error => {
         if (request !== composeRequestToken || state.modal !== 'compose') return;
         state.compose.loading = false;
-        state.accountForm.error = error.message;
-        showToast(error.message);
+        if (isUnsupportedAction(error)) {
+          account.legacy = true;
+          saveAccounts();
+          state.compose.legacyDraft = true;
+          showToast(t('legacyDraftNotice'));
+        } else {
+          state.accountForm.error = error.message;
+          showToast(error.message);
+        }
         render();
       });
     }
@@ -1184,14 +1301,22 @@
       if ((mode === 'reply' || mode === 'forward') && !message) mode = 'new';
       composeRequestToken++;
       const account = activeAccount();
-      const from = account && !account.isDemo ? account.email : (realAccounts()[0] && realAccounts()[0].email) || 'demo@hanismail.app';
+      const from = account && !account.isDemo ? (account.email || account.url) : (realAccounts()[0] && (realAccounts()[0].email || realAccounts()[0].url)) || 'demo@hanismail.app';
       state.compose = { ...blankCompose(), from };
       state.modal = 'compose';
       if (mode === 'reply' && message) {
         const currentEmail = (accountById(message.accountId) || {}).email || message.accountEmail;
-        state.compose = { ...state.compose, mode: 'reply', from: currentEmail || from, to: message.fromEmail === currentEmail ? message.to : message.fromEmail, subject: /^re:/i.test(message.subject) ? message.subject : 'Re: ' + message.subject, threadId: message.threadId, messageId: (message.messages && message.messages.length ? message.messages[message.messages.length - 1].id : '') || '', body: '' };
+        const reader = state.reader && state.reader.key === msgKey(message) ? state.reader : null;
+        const replyMessages = reader && reader.messages && reader.messages.length ? reader.messages : (message.messages || []);
+        const replyTarget = replyMessages[replyMessages.length - 1] || {};
+        const replyFrom = replyTarget.fromEmail || message.fromEmail;
+        state.compose = { ...state.compose, mode: 'reply', from: currentEmail || from, to: replyFrom === currentEmail ? (replyTarget.to || message.to) : replyFrom, subject: /^re:/i.test(message.subject) ? message.subject : 'Re: ' + message.subject, threadId: message.threadId, messageId: replyTarget.id || '', body: '' };
       } else if (mode === 'forward' && message) {
-        state.compose = { ...state.compose, mode: 'forward', from: message.accountEmail || from, subject: /^fwd:/i.test(message.subject) ? message.subject : 'Fwd: ' + message.subject, body: '\n\n---------- ' + t('forward') + ' ----------\n' + t('from') + ': ' + message.fromName + ' <' + message.fromEmail + '>\n' + t('to') + ': ' + (message.to || '') + '\n\n' + (message.plainBody || htmlToText(message.body) || message.preview || '') };
+        const reader = state.reader && state.reader.key === msgKey(message) ? state.reader : null;
+        const forwardMessages = reader && reader.messages && reader.messages.length ? reader.messages : (message.messages || []);
+        const forwardTarget = forwardMessages[forwardMessages.length - 1] || {};
+        const forwardBody = forwardTarget.plainBody || htmlToText(forwardTarget.body) || message.plainBody || htmlToText(message.body) || message.preview || '';
+        state.compose = { ...state.compose, mode: 'forward', from: message.accountEmail || from, subject: /^fwd:/i.test(message.subject) ? message.subject : 'Fwd: ' + message.subject, body: '\n\n---------- ' + t('forward') + ' ----------\n' + t('from') + ': ' + (forwardTarget.fromName || message.fromName) + ' <' + (forwardTarget.fromEmail || message.fromEmail) + '>\n' + t('to') + ': ' + (forwardTarget.to || message.to || '') + '\n\n' + forwardBody };
       }
       render();
       window.setTimeout(() => { const input = document.getElementById(mode === 'reply' || mode === 'forward' ? 'compose-body' : 'compose-to'); if (input) input.focus(); }, 60);
@@ -1240,7 +1365,9 @@
       const compose = state.compose;
       const account = composeAccount();
       const from = account && !account.isDemo && account.email ? account.email : compose.from;
-      return { from, to: compose.to, subject: compose.subject || t('noSubject'), plainBody: compose.body, cc: compose.cc, bcc: compose.bcc, mode: compose.mode, threadId: compose.threadId, messageId: compose.messageId, replyAll: compose.replyAll, draftId: compose.draftId };
+      // ClayMail reads body/htmlBody but ignores plainBody. Send both forms so
+      // the same compose payload works with the legacy and current relays.
+      return { from, to: compose.to, subject: compose.subject || t('noSubject'), body: textToHtml(compose.body), plainBody: compose.body, cc: compose.cc, bcc: compose.bcc, mode: compose.mode, threadId: compose.threadId, messageId: compose.messageId, replyAll: compose.replyAll ? 'true' : '', draftId: compose.draftId };
     }
     function composeAccount() {
       const compose = state.compose;
@@ -1263,6 +1390,12 @@
         render();
         return;
       }
+      if (account.legacy) {
+        saveLocalDraft();
+        showToast(t('legacyDraftLocal'));
+        render();
+        return;
+      }
       state.mutating = true;
       render();
       try {
@@ -1274,7 +1407,15 @@
         state.selectedId = null;
         showToast(t('draftSaved'));
         await refreshThreads();
-      } catch (error) { showToast(error.message); render(); }
+      } catch (error) {
+        if (isUnsupportedAction(error)) {
+          account.legacy = true;
+          saveAccounts();
+          saveLocalDraft();
+          showToast(t('legacyDraftLocal'));
+        } else showToast(error.message);
+        render();
+      }
       finally { state.mutating = false; render(); }
     }
     async function sendCompose() {
@@ -1301,7 +1442,19 @@
           return;
         }
         const action = compose.draftId ? 'sendDraft' : 'send';
-        await api(account.url, action, mailPayload());
+        if (account.legacy && compose.draftId) {
+          showToast(t('legacyDraftUnsupported'));
+          return;
+        }
+        try {
+          await api(account.url, action, mailPayload());
+        } catch (error) {
+          if (!isUnsupportedAction(error) || action !== 'sendDraft') throw error;
+          account.legacy = true;
+          saveAccounts();
+          showToast(t('legacyDraftUnsupported'));
+          return;
+        }
         storageRemove(LOCAL_DRAFT_KEY);
         state.modal = null;
         state.folder = 'sent';
@@ -1319,11 +1472,22 @@
       if (state.mutating || compose.loading) return;
       if (!compose.draftId) { closeModal(); return; }
       const account = composeAccount();
+      if (account && account.legacy) { showToast(t('legacyDraftUnsupported')); return; }
       state.mutating = true;
       render();
       try {
         if (!account || account.isDemo) demoThreads = demoThreads.filter(item => item.draftId !== compose.draftId);
-        else await api(account.url, 'discardDraft', { draftId: compose.draftId });
+        else {
+          try {
+            await api(account.url, 'discardDraft', { draftId: compose.draftId });
+          } catch (error) {
+            if (!isUnsupportedAction(error)) throw error;
+            account.legacy = true;
+            saveAccounts();
+            showToast(t('legacyDraftUnsupported'));
+            return;
+          }
+        }
         storageRemove(LOCAL_DRAFT_KEY);
         state.modal = null;
         state.folder = 'drafts';
@@ -1364,7 +1528,7 @@
       state.mutating = true;
       render();
       try {
-        if (account && !account.isDemo) await api(account.url, 'modify', { threadId: message.threadId, op });
+        if (account && !account.isDemo) await api(account.url, 'modify', { threadId: message.threadId, op: op === 'notSpam' ? 'inbox' : op });
         if (op === 'read' || op === 'unread') message.unread = op === 'unread';
         if (op === 'archive' || op === 'spam' || op === 'trash') {
           message.actualFolder = op === 'archive' ? 'archive' : op;
@@ -1399,7 +1563,8 @@
       render();
       try {
         const profile = await api(url, 'profile');
-        const account = { id: url, url, email: profile.email || '', status: 'connected', threads: [], counts: {}, loaded: false, loading: false, error: '' };
+        const account = { id: url, url, email: profile.email || '', status: 'connected', relayVersion: '', legacy: false, threads: [], counts: {}, loaded: false, loading: false, error: '' };
+        applyRelayProfile(account, profile);
         state.accounts.push(account);
         state.activeAccountId = account.id;
         state.accountForm = { url: '', error: '', testing: false };
@@ -1432,7 +1597,7 @@
         try {
           const profile = await api(account.url, 'profile');
           if (!state.accounts.includes(account)) return;
-          account.email = profile.email || account.email;
+          applyRelayProfile(account, profile);
           account.status = 'connected';
           account.error = '';
           saveAccounts();
@@ -1452,8 +1617,10 @@
         const countsPromise = api(account.url, 'counts').catch(() => account.counts || {});
         const results = await Promise.all([listPromise, countsPromise]);
         if (token !== loadToken || !state.accounts.includes(account)) return { ok: false, stale: true };
-        account.threads = (results[0].threads || []).map(raw => normalizeThread(raw, account, folder));
-        account.counts = results[1] || {};
+        const rows = results[0].threads || [];
+        if (!account.relayVersion && rows.some(raw => raw && !raw.actualFolder && !raw.folder && !raw.draftId && !raw.kind)) account.legacy = true;
+        account.threads = rows.map(raw => normalizeThread(raw, account, folder));
+        account.counts = Object.assign({}, account.counts || {}, results[1] || {});
         account.loaded = true;
         account.error = '';
         account.status = 'connected';
@@ -1552,7 +1719,14 @@
       else if (action === 'mobile-menu') { state.sidebarOpen = true; render(); }
       else if (action === 'close-sidebar') { state.sidebarOpen = false; render(); }
       else if (action === 'mobile-back') { state.mobileReader = false; render(); }
-      else if (action === 'toggle-list') { state.listCollapsed = !state.listCollapsed; savePreferences(); render(); }
+      else if (action === 'toggle-list') {
+        if (window.innerWidth <= 740) {
+          state.mobileReader = false;
+          state.listCollapsed = false;
+        } else state.listCollapsed = !state.listCollapsed;
+        savePreferences();
+        render();
+      }
       else if (action === 'close-modal') closeModal();
       else if (action === 'save-draft') saveDraft();
       else if (action === 'restore-local-draft') restoreLocalDraft();
@@ -1599,14 +1773,5 @@
     init();
   })();
   </script>
-</body>
-</html>
-  }
-    init();
-  })();
-  </script>
-</body>
-</html>
-script>
 </body>
 </html>
