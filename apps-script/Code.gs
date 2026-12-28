@@ -229,8 +229,11 @@ function listDrafts(query, start, max) {
     if (!needle) return true;
     try {
       var message = draft.getMessage();
+      var plain = safeCall(message, 'getPlainBody', '');
+      var html = safeCall(message, 'getBody', '');
       var haystack = [
-        message.getSubject(), message.getTo(), message.getPlainBody()
+        safeCall(message, 'getSubject', ''), safeCall(message, 'getTo', ''),
+        plain || htmlToText(html)
       ].join(' ').toLocaleLowerCase();
       return haystack.indexOf(needle) !== -1;
     } catch (error) {
@@ -448,7 +451,7 @@ function mailOptions(params, html) {
   if (params.cc) options.cc = String(params.cc);
   if (params.bcc) options.bcc = String(params.bcc);
   if (html) options.htmlBody = html;
-  if (params.from) options.from = String(params.from);
+  if (params.from && String(params.from).indexOf('@') !== -1) options.from = String(params.from);
   return options;
 }
 
