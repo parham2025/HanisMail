@@ -546,17 +546,20 @@ function saveDraft(params, mustExist) {
 
 function sendDraft(params) {
   var draft = findDraft(params.draftId);
-  if (params.to || params.subject || params.body) {
+  var id = draft.getId();
+  if (params.to || params.subject || params.body || params.plainBody || params.cc || params.bcc) {
     var result = saveDraft(params, true);
     draft = findDraft(result.draftId);
+    id = draft.getId();
   }
   draft.send();
-  return { sent: true, draftId: draft.getId() };
+  return { sent: true, draftId: id };
 }
 
 function discardDraft(params) {
   var draft = findDraft(params.draftId);
   var id = draft.getId();
-  draft.discard();
+  // GmailDraft uses deleteDraft(), not discard().
+  draft.deleteDraft();
   return { discarded: true, draftId: id };
 }
