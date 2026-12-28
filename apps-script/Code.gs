@@ -141,8 +141,36 @@ function errorCode(error) {
 }
 
 function activeEmail() {
-  var user = Session.getActiveUser();
-  var email = user ? user.getEmail() : '';
+  var email = '';
+  // For a web app deployed "Execute as: Me", the effective user is the
+  // deploying Google account and is more reliable than the caller identity.
+  try {
+    if (typeof Session.getEffectiveUser === 'function') {
+      var effectiveUser = Session.getEffectiveUser();
+      email = effectiveUser ? effectiveUser.getEmail() : '';
+    }
+  } catch (error) {
+    email = '';
+  }
+  if (!email) {
+    try {
+      var user = Session.getActiveUser();
+      email = user ? user.getEmail() : '';
+    } catch (error) {
+      email = '';
+    }
+  }
+  if (!email) {
+    try {
+      var aliases = GmailApp.getAliases();
+      if (aliases && aliases.length) {
+        var alias = aliases[0];
+        email = typeof alias === 'string' ? alias : alias.getEmail();
+      }
+    } catch (error) {
+      email = '';
+    }
+  }
   return email || 'Google account';
 }
 

@@ -17,7 +17,7 @@ Apps Script runs as **one** Google account. To connect several Gmail accounts in
 
 1. Open [script.google.com](https://script.google.com) and create a new project.
 2. Replace the editor content with `Code.gs`.
-3. Add `appsscript.json` as the project manifest (or paste its `oauthScopes` into **Project Settings → Scopes**). The GmailApp service uses the full `https://mail.google.com/` scope; the granular Gmail API scopes are not a drop-in replacement for this service.
+3. Add `appsscript.json` as the project manifest (or paste its `oauthScopes` into **Project Settings → Scopes**). The GmailApp service uses the full `https://mail.google.com/` scope; the granular Gmail API scopes are not a drop-in replacement for this service. `userinfo.email` is included so the profile action can identify the deploying account.
 4. Save the project and authorize the requested Gmail scopes.
 5. Choose **Deploy → New deployment → Web app**.
 6. Set **Execute as** to **Me** and **Who has access** to **Anyone** (or another access level appropriate for your deployment).
